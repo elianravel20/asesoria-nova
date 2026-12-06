@@ -1,6 +1,6 @@
 // ===== Configuración =====
 // Escribe aquí tu número de WhatsApp: 52 + 10 dígitos, sin espacios ni signos.
-// Ejemplo: "5215512345678" o "525512345678"
+// Ejemplo: "52" seguido de tus 10 dígitos, sin espacios
 const NUMERO_WHATSAPP = "52XXXXXXXXXX";
 
 function enlaceWhatsApp(mensaje) {
